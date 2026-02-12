@@ -1,0 +1,94 @@
+body {
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.parte-azul {
+    background-color: blue;
+    padding: 80px;
+}
+
+
+.italia {
+    background-color: green;
+    height: 120px;
+    color: white;
+    font-size: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+
+
+.jugadores {
+    background-color: white;
+    display: flex;
+}
+
+.jugador {
+    width: 500px;
+    text-align: center;
+    padding: 12px 0;
+    border-right: 3px solid black;
+    font-family: Arial;
+}
+
+.jugador:last-child {
+    border-right: none;
+}
+
+.foto {
+    width: 65px;
+    height: 65px;
+    background-color: black;
+    border-radius: 50%;
+    margin: 0 auto 8px auto;
+}
+
+
+.fecha {
+    background-color: red;
+    height: 120px;
+    color: white;
+    font-size: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+
+
+.parte-negra {
+    background-color: black;
+    color: white;
+    padding: 30px;
+    font-family: Arial;  
+}
+
+.parte-negra p {
+    margin-bottom: 15px;
+}
+
+.cuadro-blanco {
+    background-color: white;
+    height: 120px;
+    border-radius: 30px;
+}
+
+
+.menu {
+    background-color: green;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-family: Arial;
+}
